@@ -53,7 +53,3 @@ For reproducible boundary tests, this prototype defines a synthetic policy chang
 - `scripts/`: local rule benchmark and two-model / two-prompt benchmark runners.
 - `data/final_local_run.jsonl`: privacy-filtered model-backed booking and confirmation demonstration.
 - `prompts/system_v1.txt` and `system_v3.txt`: baseline and selected targeted few-shot prompt.
-
-## Before final submission
-
-The local pilot is complete, but the assignment's final evaluation must still be repeated in BITS Prayogshala. Record model identifiers, versions, settings, token counts, latency, tool calls, and outcomes there. Also add verified individual contribution evidence, required screenshots, and a demo video before final submission. The course brief deadline shown in the supplied document is 2026-11-28; confirm whether a late submission or extension is available.
