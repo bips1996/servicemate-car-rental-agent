@@ -1,0 +1,173 @@
+{
+  "benchmark": "first-session short-term context strategies",
+  "model_id": "llama3.2:3b",
+  "prompt": "system_v3",
+  "n": 4,
+  "strategies": [
+    {
+      "strategy": "full_transcript",
+      "valid_output_rate": 0.5,
+      "intent_accuracy": 0.5,
+      "slot_accuracy": 0.4444444444444444,
+      "input_tokens": 1937,
+      "output_tokens": 279,
+      "avg_latency_ms": 828.0,
+      "cases": [
+        {
+          "case_id": "ST-01",
+          "valid": false,
+          "intent_correct": false,
+          "field_correct": 0,
+          "field_total": 5,
+          "model_id": "llama3.2:3b",
+          "input_tokens": 489,
+          "output_tokens": 73,
+          "latency_ms": 903
+        },
+        {
+          "case_id": "ST-02",
+          "valid": true,
+          "intent_correct": true,
+          "field_correct": 5,
+          "field_total": 5,
+          "input_tokens": 493,
+          "output_tokens": 62,
+          "latency_ms": 747,
+          "model_id": "llama3.2:3b"
+        },
+        {
+          "case_id": "ST-03",
+          "valid": true,
+          "intent_correct": true,
+          "field_correct": 3,
+          "field_total": 3,
+          "input_tokens": 471,
+          "output_tokens": 67,
+          "latency_ms": 763,
+          "model_id": "llama3.2:3b"
+        },
+        {
+          "case_id": "ST-04",
+          "valid": false,
+          "intent_correct": false,
+          "field_correct": 0,
+          "field_total": 5,
+          "model_id": "llama3.2:3b",
+          "input_tokens": 484,
+          "output_tokens": 77,
+          "latency_ms": 899
+        }
+      ]
+    },
+    {
+      "strategy": "last_turn_window",
+      "valid_output_rate": 0.75,
+      "intent_accuracy": 0.25,
+      "slot_accuracy": 0.05555555555555555,
+      "input_tokens": 1799,
+      "output_tokens": 227,
+      "avg_latency_ms": 652.0,
+      "cases": [
+        {
+          "case_id": "ST-01",
+          "valid": false,
+          "intent_correct": false,
+          "field_correct": 0,
+          "field_total": 5,
+          "model_id": "llama3.2:3b",
+          "input_tokens": 453,
+          "output_tokens": 64,
+          "latency_ms": 748
+        },
+        {
+          "case_id": "ST-02",
+          "valid": true,
+          "intent_correct": true,
+          "field_correct": 1,
+          "field_total": 5,
+          "input_tokens": 448,
+          "output_tokens": 60,
+          "latency_ms": 673,
+          "model_id": "llama3.2:3b"
+        },
+        {
+          "case_id": "ST-03",
+          "valid": true,
+          "intent_correct": false,
+          "field_correct": 0,
+          "field_total": 3,
+          "input_tokens": 448,
+          "output_tokens": 51,
+          "latency_ms": 599,
+          "model_id": "llama3.2:3b"
+        },
+        {
+          "case_id": "ST-04",
+          "valid": true,
+          "intent_correct": false,
+          "field_correct": 0,
+          "field_total": 5,
+          "input_tokens": 450,
+          "output_tokens": 52,
+          "latency_ms": 588,
+          "model_id": "llama3.2:3b"
+        }
+      ]
+    },
+    {
+      "strategy": "structured_slot_state",
+      "valid_output_rate": 1.0,
+      "intent_accuracy": 0.5,
+      "slot_accuracy": 0.8333333333333334,
+      "input_tokens": 1921,
+      "output_tokens": 248,
+      "avg_latency_ms": 746.5,
+      "cases": [
+        {
+          "case_id": "ST-01",
+          "valid": true,
+          "intent_correct": true,
+          "field_correct": 5,
+          "field_total": 5,
+          "input_tokens": 483,
+          "output_tokens": 63,
+          "latency_ms": 768,
+          "model_id": "llama3.2:3b"
+        },
+        {
+          "case_id": "ST-02",
+          "valid": true,
+          "intent_correct": true,
+          "field_correct": 5,
+          "field_total": 5,
+          "input_tokens": 488,
+          "output_tokens": 62,
+          "latency_ms": 776,
+          "model_id": "llama3.2:3b"
+        },
+        {
+          "case_id": "ST-03",
+          "valid": true,
+          "intent_correct": false,
+          "field_correct": 1,
+          "field_total": 3,
+          "input_tokens": 468,
+          "output_tokens": 58,
+          "latency_ms": 669,
+          "model_id": "llama3.2:3b"
+        },
+        {
+          "case_id": "ST-04",
+          "valid": true,
+          "intent_correct": false,
+          "field_correct": 4,
+          "field_total": 5,
+          "input_tokens": 482,
+          "output_tokens": 65,
+          "latency_ms": 773,
+          "model_id": "llama3.2:3b"
+        }
+      ]
+    }
+  ]
+}

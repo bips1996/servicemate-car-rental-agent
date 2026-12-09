@@ -1,0 +1,18 @@
+{
+  "sessions": [
+    "2026-11-10",
+    "2026-11-15",
+    "2026-11-21"
+  ],
+  "fresh_processes": 3,
+  "key_value_store": {
+    "persistence_after_restart": true,
+    "update_replaces_old_value": true,
+    "forget_absent_after_restart": true,
+    "customer_isolation": true
+  },
+  "alternative_full_transcript": {
+    "forget_removes_old_values_without_rewriting_history": false
+  },
+  "recommendation": "customer-scoped key-value facts; transcript search retains stale facts unless all copies are rewritten"
+}

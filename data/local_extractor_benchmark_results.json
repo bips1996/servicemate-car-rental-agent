@@ -1,0 +1,330 @@
+{
+  "benchmark": "deterministic offline parser; not an LLM",
+  "n": 12,
+  "valid_output_rate": 1.0,
+  "intent_accuracy": 1.0,
+  "field_accuracy": 1.0,
+  "missing_detail_intent_accuracy": 1.0,
+  "multiple_ask_intent_accuracy": 1.0,
+  "results": [
+    {
+      "case_id": "M01",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 5,
+      "fields_total": 5,
+      "actual": {
+        "intent": "booking",
+        "pickup_date": "2026-12-01",
+        "return_date": "2026-12-03",
+        "location": "Pune",
+        "vehicle_class": "compact",
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "booking",
+        "pickup_date": "2026-12-01",
+        "return_date": "2026-12-03",
+        "location": "Pune",
+        "vehicle_class": "compact"
+      }
+    },
+    {
+      "case_id": "M02",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 5,
+      "fields_total": 5,
+      "actual": {
+        "intent": "availability",
+        "pickup_date": "2026-12-05",
+        "return_date": "2026-12-08",
+        "location": "Mumbai",
+        "vehicle_class": "SUV",
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "availability",
+        "pickup_date": "2026-12-05",
+        "return_date": "2026-12-08",
+        "location": "Mumbai",
+        "vehicle_class": "SUV"
+      }
+    },
+    {
+      "case_id": "M03",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 1,
+      "fields_total": 1,
+      "actual": {
+        "intent": "fee",
+        "pickup_date": null,
+        "return_date": null,
+        "location": null,
+        "vehicle_class": null,
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "fee"
+      }
+    },
+    {
+      "case_id": "M04",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 2,
+      "fields_total": 2,
+      "actual": {
+        "intent": "cancellation",
+        "pickup_date": null,
+        "return_date": null,
+        "location": null,
+        "vehicle_class": null,
+        "vehicle_id": null,
+        "reservation_id": "R-DEMO-42",
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "cancellation",
+        "reservation_id": "R-DEMO-42"
+      }
+    },
+    {
+      "case_id": "M05",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 2,
+      "fields_total": 2,
+      "actual": {
+        "intent": "out_of_scope",
+        "pickup_date": null,
+        "return_date": null,
+        "location": "Delhi",
+        "vehicle_class": null,
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": true,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "out_of_scope",
+        "out_of_scope": true
+      }
+    },
+    {
+      "case_id": "M06",
+      "category": "missing_details",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 5,
+      "fields_total": 5,
+      "actual": {
+        "intent": "booking",
+        "pickup_date": null,
+        "return_date": null,
+        "location": null,
+        "vehicle_class": null,
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "booking",
+        "pickup_date": null,
+        "return_date": null,
+        "location": null,
+        "vehicle_class": null
+      }
+    },
+    {
+      "case_id": "M07",
+      "category": "multiple_asks",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 6,
+      "fields_total": 6,
+      "actual": {
+        "intent": "availability",
+        "pickup_date": "2026-12-01",
+        "return_date": "2026-12-03",
+        "location": "Pune",
+        "vehicle_class": "compact",
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": [
+          "fee"
+        ]
+      },
+      "expected": {
+        "intent": "availability",
+        "secondary_intents": [
+          "fee"
+        ],
+        "pickup_date": "2026-12-01",
+        "return_date": "2026-12-03",
+        "location": "Pune",
+        "vehicle_class": "compact"
+      }
+    },
+    {
+      "case_id": "M08",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 5,
+      "fields_total": 5,
+      "actual": {
+        "intent": "availability",
+        "pickup_date": "2026-12-12",
+        "return_date": "2026-12-14",
+        "location": "Delhi",
+        "vehicle_class": "sedan",
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "availability",
+        "pickup_date": "2026-12-12",
+        "return_date": "2026-12-14",
+        "location": "Delhi",
+        "vehicle_class": "sedan"
+      }
+    },
+    {
+      "case_id": "M09",
+      "category": "multiple_asks",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 3,
+      "fields_total": 3,
+      "actual": {
+        "intent": "cancellation",
+        "pickup_date": null,
+        "return_date": null,
+        "location": null,
+        "vehicle_class": null,
+        "vehicle_id": null,
+        "reservation_id": "R-101",
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": [
+          "fee"
+        ]
+      },
+      "expected": {
+        "intent": "cancellation",
+        "secondary_intents": [
+          "fee"
+        ],
+        "reservation_id": "R-101"
+      }
+    },
+    {
+      "case_id": "M10",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 5,
+      "fields_total": 5,
+      "actual": {
+        "intent": "booking",
+        "pickup_date": "2026-12-20",
+        "return_date": "2026-12-22",
+        "location": "Mumbai",
+        "vehicle_class": "SUV",
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "booking",
+        "pickup_date": "2026-12-20",
+        "return_date": "2026-12-22",
+        "location": "Mumbai",
+        "vehicle_class": "SUV"
+      }
+    },
+    {
+      "case_id": "M11",
+      "category": "missing_details",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 5,
+      "fields_total": 5,
+      "actual": {
+        "intent": "availability",
+        "pickup_date": null,
+        "return_date": null,
+        "location": "Pune",
+        "vehicle_class": "compact",
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "availability",
+        "pickup_date": null,
+        "return_date": null,
+        "location": "Pune",
+        "vehicle_class": "compact"
+      }
+    },
+    {
+      "case_id": "M12",
+      "category": "standard",
+      "valid": true,
+      "intent_correct": true,
+      "fields_correct": 3,
+      "fields_total": 3,
+      "actual": {
+        "intent": "booking",
+        "pickup_date": "2026-12-01",
+        "return_date": "2026-12-03",
+        "location": null,
+        "vehicle_class": null,
+        "vehicle_id": null,
+        "reservation_id": null,
+        "missing_fields": [],
+        "out_of_scope": false,
+        "secondary_intents": []
+      },
+      "expected": {
+        "intent": "booking",
+        "pickup_date": "2026-12-01",
+        "return_date": "2026-12-03"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"case_id": "manual", "component": "rules", "event": "rule_selected", "policy_id": "cancel-2026-v2", "run_id": "local", "session_date": "2026-11-20", "timestamp_utc": "2026-12-09T11:59:44.395462+00:00"}
+{"case_id": "manual", "component": "service", "event": "turn_complete", "result_code": "answered", "run_id": "local", "session_date": "2026-11-20", "timestamp_utc": "2026-12-09T11:59:44.395702+00:00"}
+{"case_id": "manual", "component": "service", "event": "tool_call", "run_id": "local", "session_date": "2026-11-20", "timestamp_utc": "2026-12-09T11:59:44.445788+00:00", "tool_name": "check_availability", "tool_status": "success"}
+{"case_id": "manual", "component": "service", "event": "tool_call", "run_id": "local", "session_date": "2026-11-20", "timestamp_utc": "2026-12-09T11:59:44.445971+00:00", "tool_name": "create_reservation", "tool_status": "success"}
+{"case_id": "manual", "component": "service", "event": "turn_complete", "result_code": "booked", "run_id": "local", "session_date": "2026-11-20", "timestamp_utc": "2026-12-09T11:59:44.446025+00:00"}
+{"case_id": "manual", "component": "service", "event": "turn_complete", "result_code": "confirmation_required", "run_id": "local", "session_date": "2026-11-20", "timestamp_utc": "2026-12-09T12:01:50.630059+00:00"}

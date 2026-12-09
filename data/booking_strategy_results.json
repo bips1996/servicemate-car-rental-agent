@@ -1,0 +1,63 @@
+{
+  "benchmark": "booking workflow vs direct tool baseline",
+  "n": 2,
+  "note": "Synthetic local SQLite timings; baseline requires explicit confirmation and tool-level validation, but does not check requested class/location or quote an available vehicle before confirmation.",
+  "strategies": {
+    "one_shot_baseline": {
+      "cases": [
+        {
+          "case_id": "BASE-AVAILABLE",
+          "status": "booked",
+          "expected": "booked",
+          "correct": true,
+          "specific_car_quote_before_confirmation": false,
+          "reservation_rows": 1,
+          "tool_actions": 1,
+          "elapsed_ms": 0.89
+        },
+        {
+          "case_id": "BASE-UNAVAILABLE",
+          "status": "booked",
+          "expected": "unavailable",
+          "correct": false,
+          "specific_car_quote_before_confirmation": false,
+          "reservation_rows": 1,
+          "tool_actions": 1,
+          "elapsed_ms": 0.53
+        }
+      ],
+      "accuracy": 0.5,
+      "mean_tool_actions": 1.0,
+      "mean_elapsed_ms": 0.71,
+      "specific_car_quote_coverage": 0.0
+    },
+    "stateful_stepwise_workflow": {
+      "cases": [
+        {
+          "case_id": "BASE-AVAILABLE",
+          "status": "booked",
+          "expected": "booked",
+          "correct": true,
+          "specific_car_quote_before_confirmation": true,
+          "reservation_rows": 1,
+          "tool_actions": 3,
+          "elapsed_ms": 2.24
+        },
+        {
+          "case_id": "BASE-UNAVAILABLE",
+          "status": "unavailable",
+          "expected": "unavailable",
+          "correct": true,
+          "specific_car_quote_before_confirmation": false,
+          "reservation_rows": 0,
+          "tool_actions": 1,
+          "elapsed_ms": 0.58
+        }
+      ],
+      "accuracy": 1.0,
+      "mean_tool_actions": 2.0,
+      "mean_elapsed_ms": 1.41,
+      "specific_car_quote_coverage": 0.5
+    }
+  }
+}

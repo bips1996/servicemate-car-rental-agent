@@ -1,0 +1,22 @@
+{
+  "case_id": "OPT-01",
+  "model_id": "llama3.2:3b",
+  "prompt": "system_v3",
+  "before": {
+    "input_tokens": 448,
+    "output_tokens": 50,
+    "latency_ms": 585,
+    "status": "answered"
+  },
+  "after": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_ms": 1,
+    "status": "answered"
+  },
+  "quality_equivalent": true,
+  "input_tokens_saved": 448,
+  "output_tokens_saved": 50,
+  "latency_saved_ms": 584,
+  "scope": "clear cancellation-fee-only question; multi-intent/action requests bypass this route"
+}

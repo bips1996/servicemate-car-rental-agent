@@ -1,0 +1,29 @@
+{
+  "model_id": "llama3.2:3b",
+  "workload_assumptions": {
+    "conversations_per_day": 100,
+    "model_turns_per_conversation": 3,
+    "days_per_month": 30,
+    "clear_fee_turn_share": 0.1
+  },
+  "monthly_inference_calls_before": 9000,
+  "monthly_inference_calls_after": 8100,
+  "monthly_tokens_before": {
+    "input": 4110000,
+    "output": 535500,
+    "total": 4645500
+  },
+  "monthly_tokens_after": {
+    "input": 3706800,
+    "output": 490500,
+    "total": 4197300
+  },
+  "monthly_direct_model_charge_inr_before": 0,
+  "monthly_direct_model_charge_inr_after": 0,
+  "cost_assumption": "Local Ollama inference on already-owned hardware; no per-token API charge. Electricity, hardware depreciation, and setup time excluded.",
+  "measured_model_latency_ms_per_call": 713.0,
+  "measured_fee_fast_path_latency_ms": 1,
+  "projected_model_time_hours_before": 1.782,
+  "projected_model_time_hours_after": 1.605,
+  "projected_model_time_saved_hours": 0.178
+}

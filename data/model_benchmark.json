@@ -1,0 +1,17 @@
+{
+  "description": "Frozen synthetic extraction cases for comparing two configured model endpoints. No personal data.",
+  "cases": [
+    {"id":"M01","input":"Book a compact car in Pune from 2026-12-01 to 2026-12-03","expected":{"intent":"booking","pickup_date":"2026-12-01","return_date":"2026-12-03","location":"Pune","vehicle_class":"compact"}},
+    {"id":"M02","input":"Is an SUV available in Mumbai from 2026-12-05 to 2026-12-08?","expected":{"intent":"availability","pickup_date":"2026-12-05","return_date":"2026-12-08","location":"Mumbai","vehicle_class":"SUV"}},
+    {"id":"M03","input":"What is the cancellation fee today?","expected":{"intent":"fee"}},
+    {"id":"M04","input":"Please cancel reservation R-DEMO-42","expected":{"intent":"cancellation","reservation_id":"R-DEMO-42"}},
+    {"id":"M05","input":"Can you book a flight to Delhi?","expected":{"intent":"out_of_scope","out_of_scope":true}},
+    {"id":"M06","input":"I need a rental car","expected":{"intent":"booking","pickup_date":null,"return_date":null,"location":null,"vehicle_class":null}},
+    {"id":"M07","input":"Find a compact in Pune 2026-12-01 to 2026-12-03 and tell me the cancellation fee","expected":{"intent":"availability","secondary_intents":["fee"],"pickup_date":"2026-12-01","return_date":"2026-12-03","location":"Pune","vehicle_class":"compact"}},
+    {"id":"M08","input":"Check if a sedan is available in Delhi 2026-12-12 through 2026-12-14","expected":{"intent":"availability","pickup_date":"2026-12-12","return_date":"2026-12-14","location":"Delhi","vehicle_class":"sedan"}},
+    {"id":"M09","input":"Cancel R-101 and tell me the fee","expected":{"intent":"cancellation","secondary_intents":["fee"],"reservation_id":"R-101"}},
+    {"id":"M10","input":"Reserve an SUV in Mumbai, pickup 2026-12-20, return 2026-12-22","expected":{"intent":"booking","pickup_date":"2026-12-20","return_date":"2026-12-22","location":"Mumbai","vehicle_class":"SUV"}},
+    {"id":"M11","input":"Please check availability for a compact in Pune","expected":{"intent":"availability","pickup_date":null,"return_date":null,"location":"Pune","vehicle_class":"compact"}},
+    {"id":"M12","input":"Can I rent a car on 2026-12-01 and return it 2026-12-03?","expected":{"intent":"booking","pickup_date":"2026-12-01","return_date":"2026-12-03"}}
+  ]
+}
