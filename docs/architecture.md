@@ -22,7 +22,7 @@ The primary local path uses an Ollama model to produce structured JSON; invalid 
 
 ## Context and state budget
 
-The local model prompt uses a 3,000-token context budget with 400 tokens reserved for the response. The planned allocation is up to 700 tokens for system instructions, up to 1,900 tokens for the current English turn, and no raw transcript history in the model prompt. Each turn cuts the prior raw transcript and keeps only task slots, pending confirmation, and consented long-term facts in SQLite, merged by code. Overlong current turns are rejected with a request to split or shorten them. The character guard allows 5,700 English characters as an approximate upper bound; actual prompt-token counts are recorded from the inference response. The pilot prompts stayed below 500 input tokens. This English heuristic must be rechecked on the final Prayogshala workload.
+The local model prompt uses a 3,000-token context budget with 400 tokens reserved for the response. The planned allocation is up to 700 tokens for system instructions, up to 1,900 tokens for the current English turn, and no raw transcript history in the model prompt. Each turn cuts the prior raw transcript and keeps only task slots, pending confirmation, and consented long-term facts in SQLite, merged by code. Overlong current turns are rejected with a request to split or shorten them. The character guard allows 5,700 English characters as an approximate upper bound; actual prompt-token counts are recorded from the inference response. Pilot prompts stayed below 500 input tokens.
 
 ## Orchestration choices
 
@@ -36,10 +36,4 @@ The local model prompt uses a 3,000-token context budget with 400 tokens reserve
 
 ## V25 rule fixture
 
-The code uses synthetic fee versions: ₹500 effective from 2026-01-01 and ₹800 effective from 2026-11-20, inclusive. The session date determines the cancellation fee. No source-company policy was provided, so these values are fixtures for demonstrating effective-dated selection and must be labeled synthetic in the report.
-
-## Current limitations to close before submission
-
-- Repeat the local model comparison in BITS Prayogshala and report the environment-specific measurements.
-- Capture required screenshots and demo video, and complete the individual contribution evidence from actual team work.
-- Validate the group-number calculation with the method supplied by the course; the assignment brief only provides the group-to-variant table.
+The code uses synthetic fee versions: ₹500 effective from 2026-01-01 and ₹800 effective from 2026-11-20, inclusive. The session date determines the cancellation fee. No source-company policy was provided, so these values are synthetic fixtures for demonstrating effective-dated selection.
